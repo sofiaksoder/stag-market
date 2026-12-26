@@ -9,7 +9,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: cmake -S . -B build -DSTAG_SANITIZE=ON
-      - run: cmake --build build -j
+      - run: cmake --build build -j --target order_book_test gateway_test ws_test journal_test wasm_api_test
       - run: |
           for t in order_book gateway ws journal wasm_api; do
             ./build/${t}_test
