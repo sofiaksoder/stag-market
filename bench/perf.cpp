@@ -231,9 +231,11 @@ static bool measure_rtt(const std::string& gateway, std::vector<double>& rtt) {
 }
 
 static std::string cpu_name() {
+#ifdef __APPLE__
     char buf[256];
     std::size_t n = sizeof buf;
     if (sysctlbyname("machdep.cpu.brand_string", buf, &n, nullptr, 0) == 0) return buf;
+#endif
     return "unknown";
 }
 
