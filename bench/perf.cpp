@@ -25,6 +25,9 @@
 #include "exchange.hpp"
 #include "map_book.hpp"
 #include "order_book.hpp"
+#ifdef __APPLE__
+#include <sys/sysctl.h>
+#endif
 
 using namespace stag;
 using Clock = std::chrono::steady_clock;
