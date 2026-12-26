@@ -31,8 +31,8 @@ A stock exchange matching engine written from scratch in C++20, with Python bots
 
 ## More
 
-- [Design and development](docs/design.md): architecture, benchmarks, build and run instructions
-- [Trading guide](docs/trading-guide.md): how to use the demo
+- [Design and development](design.md): architecture, benchmarks, build and run instructions
+- [Trading guide](trading-guide.md): how to use the demo
 
 The name comes from a "stag": a trader who buys shares at an IPO and sells them as soon as trading opens.
 
