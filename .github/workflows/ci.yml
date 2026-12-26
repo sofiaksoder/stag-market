@@ -1,0 +1,16 @@
+name: tests
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  cpp:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: cmake -S . -B build -DSTAG_SANITIZE=ON
+      - run: cmake --build build -j
+      - run: |
+          for t in order_book gateway ws journal wasm_api; do
+            ./build/${t}_test
+          done
