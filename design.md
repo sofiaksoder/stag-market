@@ -1,4 +1,4 @@
-# Stag Market: Details
+# Stag Market: design
 
 ## Design decisions
 
